@@ -18,3 +18,4 @@ input_resumes/
 *.log
 *.zip
 .ipynb_checkpoints/
+!Stock Prediction Model.keras
