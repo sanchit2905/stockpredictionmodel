@@ -100,4 +100,3 @@ Sanchit Narang · Portfolio version
 
 B.Tech - Artificial Intelligence & Machine Learning
 
-Original project and model source — [Ayesha Khurana, Stock Price Prediction](https://github.com/ayeshakhurana/Stock-Price-Prediction/tree/8af5e949eb04f81c172de100cb410141625bba1f). This version preserves the supplied weights and updates the replay, price scaling and comparison charts.
